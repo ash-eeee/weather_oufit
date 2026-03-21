@@ -1,6 +1,6 @@
 import requests
 import os
-from dotenv import load_ext  # 這是用來讀取 .env 檔的工具
+from dotenv import load_dotenv  # 這是用來讀取 .env 檔的工具
 
 # 載入設定
 load_dotenv()
